@@ -40,7 +40,7 @@
       "topics": [],
       "url": "https://events.berkeley.edu/Library/event/329954-exhibit-de-y-para-el-pueblo-by-and-for-the-people-rev",
       "source": "livewhale",
-      "end_date": "2027-06-15",
+      "end_date": "2027-04-29",
       "dates": [
         "2026-12-15",
         "2026-12-16",
@@ -177,54 +177,7 @@
         "2027-04-26",
         "2027-04-27",
         "2027-04-28",
-        "2027-04-29",
-        "2027-04-30",
-        "2027-05-01",
-        "2027-05-02",
-        "2027-05-03",
-        "2027-05-04",
-        "2027-05-05",
-        "2027-05-06",
-        "2027-05-07",
-        "2027-05-08",
-        "2027-05-09",
-        "2027-05-10",
-        "2027-05-11",
-        "2027-05-12",
-        "2027-05-13",
-        "2027-05-14",
-        "2027-05-15",
-        "2027-05-16",
-        "2027-05-17",
-        "2027-05-18",
-        "2027-05-19",
-        "2027-05-20",
-        "2027-05-21",
-        "2027-05-22",
-        "2027-05-23",
-        "2027-05-24",
-        "2027-05-25",
-        "2027-05-26",
-        "2027-05-27",
-        "2027-05-28",
-        "2027-05-29",
-        "2027-05-30",
-        "2027-05-31",
-        "2027-06-01",
-        "2027-06-02",
-        "2027-06-03",
-        "2027-06-04",
-        "2027-06-05",
-        "2027-06-06",
-        "2027-06-07",
-        "2027-06-08",
-        "2027-06-09",
-        "2027-06-10",
-        "2027-06-11",
-        "2027-06-12",
-        "2027-06-13",
-        "2027-06-14",
-        "2027-06-15"
+        "2027-04-29"
       ]
     },
     {
@@ -241,7 +194,7 @@
       "topics": [],
       "url": "https://events.berkeley.edu/Library/event/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "source": "livewhale",
-      "end_date": "2027-05-30",
+      "end_date": "2027-04-29",
       "dates": [
         "2026-12-15",
         "2026-12-16",
@@ -378,38 +331,7 @@
         "2027-04-26",
         "2027-04-27",
         "2027-04-28",
-        "2027-04-29",
-        "2027-04-30",
-        "2027-05-01",
-        "2027-05-02",
-        "2027-05-03",
-        "2027-05-04",
-        "2027-05-05",
-        "2027-05-06",
-        "2027-05-07",
-        "2027-05-08",
-        "2027-05-09",
-        "2027-05-10",
-        "2027-05-11",
-        "2027-05-12",
-        "2027-05-13",
-        "2027-05-14",
-        "2027-05-15",
-        "2027-05-16",
-        "2027-05-17",
-        "2027-05-18",
-        "2027-05-19",
-        "2027-05-20",
-        "2027-05-21",
-        "2027-05-22",
-        "2027-05-23",
-        "2027-05-24",
-        "2027-05-25",
-        "2027-05-26",
-        "2027-05-27",
-        "2027-05-28",
-        "2027-05-29",
-        "2027-05-30"
+        "2027-04-29"
       ]
     },
     {
@@ -1353,6 +1275,27 @@
       "end_time": "1:15 PM"
     },
     {
+      "id": "livewhale_20261216T200000Z-340918@events.berkeley.edu",
+      "title": "Eslam Abdelaleem: The search for lost information: where does a neuron's predictability go?",
+      "organizer": "HWNI",
+      "date": "2026-12-16",
+      "time": "12:00 PM",
+      "location": "Warren 205A",
+      "description": "Join via Zoom (https://berkeley.zoom.us/j/92645313112) From mice to humans, neurons in higher cortical areas integrate their inputs over longer times, so their activity has a longer memory. Such activity should be easier to predict from its own past. Yet in the mouse visual cortex, single neurons in higher areas are less predictable from their own past. Did these areas remove what is predictable, as the theory of efficient coding states, or did the predictability move to where we do not measure? Telling these apart needs a theory of the measurement itself, because predictability is usually measured only for the next moment and from one neuron or a few. In an exactly solvable model of neural populations, we show that a longer memory can lower a neuron's predictability over the next moment but not over its whole future. The model also shows that predicting from groups of neurons tells whether the predictability moved to other neurons. Thus, in order to say where the predictability went, we need estimates of information in potentially thousands of dimensions, a historically impossible endeavor, as classical estimators struggle beyond about roughly ten dimensions. We found a way past this limit on a not-so-short detour through machine learning. When we built deep versions of the information bottleneck for high dimensional datasets, the hardest term turned out to be the information that two variables share, the quantity that our measurements need. We show that indeed we can estimate information in thousands of dimensions with neural networks and a protocol adapted for finite data. We first show that our estimators recover the model's exact values. Then, in a first analysis of Allen Neuropixels recordings, neurons in the anteromedial higher visual area are slightly less predictable than those in the primary visual cortex over the next moment but more predictable over their whole future. This result suggests that at least part of the predictability that seemed lost moved further ahead in time. Aside from the predictability problem, the new class of estimators opens a door to information-theoretic analyses at the scale of modern neuroscience and beyond.",
+      "tags": [
+        "Academic",
+        "Science & Tech"
+      ],
+      "topics": [
+        "health-medicine",
+        "biology-life-sciences",
+        "ai-machine-learning"
+      ],
+      "url": "https://events.berkeley.edu/HWNI/event/340918-eslam-abdelaleem-the-search-for-lost-information-wher",
+      "source": "livewhale",
+      "end_time": "1:00 PM"
+    },
+    {
       "id": "livewhale_20261216T200000Z-338845@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -1367,27 +1310,6 @@
       "url": "https://events.berkeley.edu/recsports/event/338845-lap-swim",
       "source": "livewhale",
       "end_time": "3:00 PM"
-    },
-    {
-      "id": "livewhale_20261216T200000Z-340918@events.berkeley.edu",
-      "title": "Redwood Seminar: The search for lost information: where does a neuron's predictability go?",
-      "organizer": "HWNI",
-      "date": "2026-12-16",
-      "time": "12:00 PM",
-      "location": "Warren Hall room 205A and Zoom",
-      "description": "Join via Zoom (https://berkeley.zoom.us/j/92645313112) From mice to humans, neurons in higher cortical areas integrate their inputs over longer times, so their activity has a longer memory. Such activity should be easier to predict from its own past. Yet in the mouse visual cortex, single neurons in higher areas are less predictable from their own past. Did these areas remove what is predictable, as the theory of efficient coding states, or did the predictability move to where we do not measure? Telling these apart needs a theory of the measurement itself, because predictability is usually measured only for the next moment and from one neuron or a few. In an exactly solvable model of neural populations, we show that a longer memory can lower a neuron's predictability over the next moment but not over its whole future. The model also shows that predicting from groups of neurons tells whether the predictability moved to other neurons. Thus, in order to say where the predictability went, we need estimates of information in potentially thousands of dimensions, a historically impossible endeavor, as classical estimators struggle beyond about roughly ten dimensions. We found a way past this limit on a not-so-short detour through machine learning. When we built deep versions of the information bottleneck for high dimensional datasets, the hardest term turned out to be the information that two variables share, the quantity that our measurements need. We show that indeed we can estimate information in thousands of dimensions with neural networks and a protocol adapted for finite data. We first show that our estimators recover the model's exact values. Then, in a first analysis of Allen Neuropixels recordings, neurons in the anteromedial higher visual area are slightly less predictable than those in the primary visual cortex over the next moment but more predictable over their whole future. This result suggests that at least part of the predictability that seemed lost moved further ahead in time. Aside from the predictability problem, the new class of estimators opens a door to information-theoretic analyses at the scale of modern neuroscience and beyond.",
-      "tags": [
-        "Academic",
-        "Science & Tech"
-      ],
-      "topics": [
-        "health-medicine",
-        "biology-life-sciences",
-        "ai-machine-learning"
-      ],
-      "url": "https://events.berkeley.edu/HWNI/event/340918-redwood-seminar-the-search-for-lost-information",
-      "source": "livewhale",
-      "end_time": "1:00 PM"
     },
     {
       "id": "bampfa_exhibition-tour-some-particular-heaven",
@@ -2501,6 +2423,22 @@
       "source": "livewhale"
     },
     {
+      "id": "livewhale_20261219T160000Z-341173@events.berkeley.edu",
+      "title": "BB Practice (Finals)",
+      "organizer": "Recreational Sports",
+      "date": "2026-12-19",
+      "time": "8:00 AM",
+      "location": "RSF Blue Gym",
+      "description": "BB Practice (Finals)",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341173-bb-practice-finals",
+      "source": "livewhale",
+      "end_time": "11:00 AM"
+    },
+    {
       "id": "livewhale_20261219T160000Z-339036@events.berkeley.edu",
       "title": "Open Rec Field Use",
       "organizer": "Recreational Sports",
@@ -2547,22 +2485,6 @@
       "url": "https://events.berkeley.edu/recsports/event/339032-building-hours-rsf",
       "source": "livewhale",
       "end_time": "4:00 PM"
-    },
-    {
-      "id": "livewhale_20261219T180000Z-339033@events.berkeley.edu",
-      "title": "IA BB Practice",
-      "organizer": "Recreational Sports",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "location": "RSF Blue Gym",
-      "description": "IA BB Practice",
-      "tags": [
-        "Sports"
-      ],
-      "topics": [],
-      "url": "https://events.berkeley.edu/recsports/event/339033-ia-bb-practice",
-      "source": "livewhale",
-      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20261219T180000Z-339034@events.berkeley.edu",
@@ -2635,7 +2557,7 @@
       "organizer": "Recreational Sports",
       "date": "2026-12-19",
       "time": "1:00 PM",
-      "location": "Haas Pavilion Arena",
+      "location": "RSF Blue Gym",
       "description": "BB Practice (Finals)",
       "tags": [
         "Sports"
@@ -3169,6 +3091,22 @@
       "end_time": "1:00 PM"
     },
     {
+      "id": "livewhale_20261222T160000Z-341172@events.berkeley.edu",
+      "title": "MBB VT Shootaround",
+      "organizer": "Recreational Sports",
+      "date": "2026-12-22",
+      "time": "8:00 AM",
+      "location": "RSF Blue Gym",
+      "description": "MBB VT Shootaround",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341172-mbb-vt-shootaround",
+      "source": "livewhale",
+      "end_time": "9:00 AM"
+    },
+    {
       "id": "livewhale_20261222T160000Z-338997@events.berkeley.edu",
       "title": "Open Rec Field Use",
       "organizer": "Recreational Sports",
@@ -3199,22 +3137,6 @@
       "url": "https://events.berkeley.edu/recsports/event/338996-building-hours-rsf",
       "source": "livewhale",
       "end_time": "4:00 PM"
-    },
-    {
-      "id": "livewhale_20261222T180000Z-339138@events.berkeley.edu",
-      "title": "IA BB Practice",
-      "organizer": "Recreational Sports",
-      "date": "2026-12-22",
-      "time": "10:00 AM",
-      "location": "RSF Blue Gym",
-      "description": "IA BB Practice",
-      "tags": [
-        "Sports"
-      ],
-      "topics": [],
-      "url": "https://events.berkeley.edu/recsports/event/339138-ia-bb-practice",
-      "source": "livewhale",
-      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20261222T180000Z-339139@events.berkeley.edu",
@@ -4428,6 +4350,38 @@
       "end_time": "2:00 PM"
     },
     {
+      "id": "livewhale_20270102T180000Z-341408@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341408-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "3:30 PM"
+    },
+    {
+      "id": "livewhale_20270102T180000Z-341409@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341409-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "3:30 PM"
+    },
+    {
       "id": "livewhale_20270102T180000Z-341123@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -4512,6 +4466,38 @@
       "url": "https://events.berkeley.edu/recsports/event/339333-ia-bb-practice",
       "source": "livewhale",
       "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270103T180000Z-341406@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-03",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341406-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270103T180000Z-341407@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-03",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341407-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
     },
     {
       "id": "livewhale_20270103T180000Z-341122@events.berkeley.edu",
@@ -4641,6 +4627,38 @@
       "end_time": "2:00 PM"
     },
     {
+      "id": "livewhale_20270104T180000Z-341404@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-04",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341404-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270104T180000Z-341405@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-04",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341405-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270104T180000Z-341121@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -4687,6 +4705,38 @@
       "url": "https://events.berkeley.edu/recsports/event/339329-ia-bb-practice",
       "source": "livewhale",
       "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270105T180000Z-341402@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-05",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341402-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270105T180000Z-341403@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-05",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341403-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
     },
     {
       "id": "livewhale_20270105T180000Z-341120@events.berkeley.edu",
@@ -4792,6 +4842,38 @@
       "end_time": "2:00 PM"
     },
     {
+      "id": "livewhale_20270106T180000Z-341400@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-06",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341400-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270106T180000Z-341401@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-06",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341401-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270106T180000Z-341119@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -4886,21 +4968,6 @@
       ]
     },
     {
-      "id": "livewhale_20270107T080000Z-338602@events.berkeley.edu",
-      "title": "Learning How English Works",
-      "organizer": "CRLP",
-      "date": "2027-01-07",
-      "time": "All day",
-      "location": "San Mateo County Office of Education",
-      "description": "CRLP at UC Berkeley is proud to collaborate with San Mateo County Office of Education to offer CRLP's Learning How English Works to all 6th-12th Grade Teachers, Special Educators, and Administrators. This professional development institute is designed to help unpack and implement Part II of the California ELD Standards. Learning How English Works deepens understanding of the California ELD Standards and guides teachers in planning language lessons for Designated ELD instruction.",
-      "tags": [
-        "Academic"
-      ],
-      "topics": [],
-      "url": "https://events.berkeley.edu/live/events/338535-learning-how-english-works",
-      "source": "livewhale"
-    },
-    {
       "id": "livewhale_20270107T180000Z-339327@events.berkeley.edu",
       "title": "IA BB Practice",
       "organizer": "Recreational Sports",
@@ -4915,6 +4982,38 @@
       "url": "https://events.berkeley.edu/recsports/event/339327-ia-bb-practice",
       "source": "livewhale",
       "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270107T180000Z-341398@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-07",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341398-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270107T180000Z-341399@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-07",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341399-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
     },
     {
       "id": "livewhale_20270107T180000Z-341118@events.berkeley.edu",
@@ -5091,6 +5190,38 @@
       "url": "https://events.berkeley.edu/recsports/event/339326-ia-bb-practice",
       "source": "livewhale",
       "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270108T180000Z-341396@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-08",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341396-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270108T180000Z-341397@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-08",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341397-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
     },
     {
       "id": "livewhale_20270108T180000Z-341117@events.berkeley.edu",
@@ -5316,6 +5447,38 @@
       "end_time": "2:00 PM"
     },
     {
+      "id": "livewhale_20270109T180000Z-341394@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-09",
+      "time": "10:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341394-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270109T180000Z-341395@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-09",
+      "time": "10:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341395-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270109T180000Z-341116@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -5449,6 +5612,38 @@
         }
       ],
       "end_time": "6:30 PM"
+    },
+    {
+      "id": "livewhale_20270110T160000Z-341392@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-10",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341392-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270110T160000Z-341393@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-10",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341393-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
     },
     {
       "id": "livewhale_20270110T160000Z-341115@events.berkeley.edu",
@@ -5611,6 +5806,38 @@
       "end_time": "10:00 AM"
     },
     {
+      "id": "livewhale_20270111T160000Z-341390@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-11",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341390-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270111T160000Z-341391@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-11",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341391-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
       "id": "livewhale_20270111T180000Z-339403@events.berkeley.edu",
       "title": "IA BB Practice",
       "organizer": "Recreational Sports",
@@ -5734,6 +5961,38 @@
       "url": "https://events.berkeley.edu/recsports/event/341061-lap-swim",
       "source": "livewhale",
       "end_time": "9:00 AM"
+    },
+    {
+      "id": "livewhale_20270112T160000Z-341388@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-12",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341388-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270112T160000Z-341389@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-12",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341389-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
     },
     {
       "id": "livewhale_20270112T180000Z-339401@events.berkeley.edu",
@@ -5885,6 +6144,38 @@
       "url": "https://events.berkeley.edu/recsports/event/341057-lap-swim",
       "source": "livewhale",
       "end_time": "9:00 AM"
+    },
+    {
+      "id": "livewhale_20270113T160000Z-341386@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-13",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341386-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270113T160000Z-341387@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-13",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341387-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
     },
     {
       "id": "livewhale_20270113T180000Z-339399@events.berkeley.edu",
@@ -6135,6 +6426,38 @@
       "url": "https://events.berkeley.edu/recsports/event/341053-lap-swim",
       "source": "livewhale",
       "end_time": "9:00 AM"
+    },
+    {
+      "id": "livewhale_20270114T160000Z-341384@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-14",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341384-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270114T160000Z-341385@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-14",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341385-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
     },
     {
       "id": "livewhale_20270114T170000Z-338947@events.berkeley.edu",
@@ -6430,6 +6753,38 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270115T160000Z-341382@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-15",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341382-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270115T160000Z-341383@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-15",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341383-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
       "id": "livewhale_20270115T180000Z-339396@events.berkeley.edu",
       "title": "IA BB Practice",
       "organizer": "Recreational Sports",
@@ -6661,6 +7016,38 @@
       "end_time": "10:00 AM"
     },
     {
+      "id": "livewhale_20270116T160000Z-341380@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-16",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341380-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270116T160000Z-341381@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-16",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341381-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270116T180000Z-339395@events.berkeley.edu",
       "title": "IA BB Practice",
       "organizer": "Recreational Sports",
@@ -6809,6 +7196,38 @@
           "url": "https://bampfa.org/event/so-paris"
         }
       ],
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270117T160000Z-341379@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-17",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341379-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
+      "id": "livewhale_20270117T170000Z-341378@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-17",
+      "time": "9:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341378-open-rec-climbing",
+      "source": "livewhale",
       "end_time": "7:30 PM"
     },
     {
@@ -6969,6 +7388,38 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270118T160000Z-341376@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-18",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341376-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "7:00 PM"
+    },
+    {
+      "id": "livewhale_20270118T160000Z-341377@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-18",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341377-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "7:30 PM"
+    },
+    {
       "id": "livewhale_20270118T160000Z-341114@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -7083,6 +7534,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270119T150000Z-341375@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-19",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341375-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270119T150000Z-341113@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -7137,6 +7604,22 @@
         "2027-01-21",
         "2027-01-22"
       ]
+    },
+    {
+      "id": "livewhale_20270119T180000Z-341167@events.berkeley.edu",
+      "title": "PHYSED 3 016 23968 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-19",
+      "time": "10:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 3 016 23968 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341167-physed-3-016-23968-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
     },
     {
       "id": "livewhale_20270119T180000Z-340745@events.berkeley.edu",
@@ -7231,6 +7714,54 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270119T200000Z-341166@events.berkeley.edu",
+      "title": "PHYSED 4 010 24397 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-19",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 010 24397 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341166-physed-4-010-24397-2272",
+      "source": "livewhale",
+      "end_time": "1:59 PM"
+    },
+    {
+      "id": "livewhale_20270119T230000Z-341374@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-19",
+      "time": "3:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341374-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
+      "id": "livewhale_20270120T000000Z-341333@events.berkeley.edu",
+      "title": "BSL Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-19",
+      "time": "4:00 PM",
+      "location": "McCone 220",
+      "description": "Join us for our weekly BSL seminars, beginning at 4:00 p.m. in 220 McCone Hall.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341333-bsl-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
+    },
+    {
       "id": "livewhale_20270120T000000Z-341038@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -7280,6 +7811,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270120T150000Z-341373@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-20",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341373-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270120T150000Z-341112@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -7309,13 +7856,29 @@
         "Student Life"
       ],
       "topics": [
-        "social-sciences",
         "theater-dance",
-        "health-medicine"
+        "health-medicine",
+        "social-sciences"
       ],
       "url": "https://events.berkeley.edu/crg/event/339854-raising-the-americas-toward-decolonial-reproductive-j",
       "source": "livewhale",
       "end_time": "5:00 PM"
+    },
+    {
+      "id": "livewhale_20270120T190000Z-341165@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-20",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341165-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
     },
     {
       "id": "livewhale_20270120T193000Z-341036@events.berkeley.edu",
@@ -7366,6 +7929,54 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270120T200000Z-341164@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-20",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341164-physed-4-002-23963-2272",
+      "source": "livewhale",
+      "end_time": "12:59 PM"
+    },
+    {
+      "id": "livewhale_20270120T211000Z-341302@events.berkeley.edu",
+      "title": "CIPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-20",
+      "time": "1:10 PM",
+      "location": "131 Campbell Hall",
+      "description": "Wednesdays 1:10-2:00 PM. In-person talks will be in 131 Campbell Hall. Typically we will provide a simple lunch from 12:45-1:05.\nFor a Zoom link to the meeting please contact: militzer @ berkeley . edu",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341302-cips-seminar",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270120T220000Z-341372@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-20",
+      "time": "2:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341372-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
       "id": "livewhale_20270121T000000Z-337872@events.berkeley.edu",
       "title": "Antonia Mardones Marshall | Unsettling Whiteness: Race, Nation, and Afro-Descendant Recognition in Argentina and Chile",
       "organizer": "Center for Latin American and Caribbean Studies",
@@ -7404,7 +8015,7 @@
     {
       "id": "livewhale_20270121T000000Z-337079@events.berkeley.edu",
       "title": "MAS-E Program Info Session",
-      "organizer": "UC Berkeley",
+      "organizer": "FUNG",
       "date": "2027-01-20",
       "time": "4:00 PM",
       "location": "Online",
@@ -7478,6 +8089,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270121T150000Z-341371@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-21",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341371-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270121T150000Z-341111@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -7526,9 +8153,9 @@
         "Student Life"
       ],
       "topics": [
-        "social-sciences",
         "theater-dance",
-        "health-medicine"
+        "health-medicine",
+        "social-sciences"
       ],
       "url": "https://events.berkeley.edu/crg/event/339857-raising-the-americas-toward-decolonial-reproductive-j",
       "source": "livewhale",
@@ -7600,6 +8227,22 @@
       "end_time": "4:30 PM"
     },
     {
+      "id": "livewhale_20270121T230000Z-341370@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-21",
+      "time": "3:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341370-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270121T233000Z-338384@events.berkeley.edu",
       "title": "Antonio Fernandez-Ruiz: Neuroscience Seminar Series",
       "organizer": "Neuroscience",
@@ -7618,6 +8261,23 @@
       "url": "https://events.berkeley.edu/live/events/338380-antonio-fernandez-ruiz-neuroscience-seminar-series",
       "source": "livewhale",
       "end_time": "4:30 PM"
+    },
+    {
+      "id": "livewhale_20270121T234500Z-341175@events.berkeley.edu",
+      "title": "EPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-21",
+      "time": "3:45 PM",
+      "location": "McCone 141",
+      "description": "Join us for our weekly EPS seminars, beginning at 3:45pm. in 141 McCone Hall. Refreshments will be served beforehand, from 3:00–3:30pm in McCone 340. A reception will follow the seminar on the 5th-floor balcony.",
+      "tags": [
+        "Academic",
+        "Student Life"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341175-eps-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270122T000000Z-340507@events.berkeley.edu",
@@ -7742,6 +8402,38 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270122T150000Z-341368@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-22",
+      "time": "7:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341368-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "6:00 PM"
+    },
+    {
+      "id": "livewhale_20270122T150000Z-341369@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-22",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341369-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270122T150000Z-341109@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -7771,8 +8463,8 @@
         "Student Life"
       ],
       "topics": [
-        "social-sciences",
         "health-medicine",
+        "social-sciences",
         "theater-dance"
       ],
       "url": "https://events.berkeley.edu/crg/event/339858-raising-the-americas-toward-decolonial-reproductive-j",
@@ -7984,6 +8676,38 @@
           "url": "https://admin.calbears.com/calendar.aspx?game_id=39273&sport_id=11"
         }
       ]
+    },
+    {
+      "id": "livewhale_20270123T160000Z-341366@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-23",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341366-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270123T160000Z-341367@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-23",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341367-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
     },
     {
       "id": "livewhale_20270123T160000Z-341108@events.berkeley.edu",
@@ -8254,6 +8978,38 @@
       "end_time": "11:00 PM"
     },
     {
+      "id": "livewhale_20270124T160000Z-341364@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-24",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341364-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
+      "id": "livewhale_20270124T160000Z-341365@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-24",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341365-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270124T160000Z-341106@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -8497,6 +9253,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270125T150000Z-341363@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-25",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341363-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
+    },
+    {
       "id": "livewhale_20270125T150000Z-341105@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -8549,6 +9321,41 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270125T190000Z-341163@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-25",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341163-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
+    },
+    {
+      "id": "berkeley_law_784804",
+      "title": "[ASP] Learning from Past Exams",
+      "organizer": "Academic Skills Program",
+      "date": "2027-01-25",
+      "time": "11:30 AM",
+      "location": "130 Law Building",
+      "description": "Your past exams aren’t just grades—they’re data. Come to this workshop hosted by the Academic Skills Program on turning past exams into a game plan. We will help you understand how to decode feedback, identify areas for improvement, and make a study plan to target what needs work.\n\nMove beyond the grades and turn last semester’s stress into this semester’s success.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, January 25, and Friday, January 29. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-learning-from-past-exams-2/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270125T193000Z-341020@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -8579,6 +9386,38 @@
       "url": "https://events.berkeley.edu/recsports/event/341019-lap-swim",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270125T200000Z-341162@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-25",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341162-physed-4-002-23963-2272",
+      "source": "livewhale",
+      "end_time": "12:59 PM"
+    },
+    {
+      "id": "livewhale_20270125T220000Z-341362@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-25",
+      "time": "2:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341362-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270125T220000Z-283442@events.berkeley.edu",
@@ -8707,6 +9546,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270126T180000Z-341161@events.berkeley.edu",
+      "title": "PHYSED 3 016 23968 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-26",
+      "time": "10:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 3 016 23968 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341161-physed-3-016-23968-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
+    },
+    {
       "id": "livewhale_20270126T180000Z-340752@events.berkeley.edu",
       "title": "UC Botanical Garden Florilegium",
       "organizer": "UC Botanical Garden",
@@ -8742,6 +9597,25 @@
       "end_time": "1:15 PM"
     },
     {
+      "id": "livewhale_20270126T193000Z-341332@events.berkeley.edu",
+      "title": "The Skills You Bring",
+      "organizer": "Human Resources",
+      "date": "2027-01-26",
+      "time": "11:30 AM",
+      "location": "Virtual Location",
+      "description": "The skills you enjoy are key contributors to both professional success and personal satisfaction. Discover the power of the skills that interest you most and how those skills support your career mobility, adaptability, and overall job satisfaction. Learning Outcomes: Attendees will 1) recognize their transferable skills – the skills they enjoy and are most interested in contributing – that can be applied across different roles and industries, 2) engage in a skills assessment exercise to align their career interests and goals, enhancing their career mobility and adaptability, and 3) gain knowledge about various career development resources and activities available to support their professional growth and enhance their career development journey. Registrants will be sent a Zoom link and bCal invite as the virtual workshop date draws near.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "workshops-skills",
+        "career-jobs"
+      ],
+      "url": "https://events.berkeley.edu/hr/event/341332-the-skills-you-bring",
+      "source": "livewhale",
+      "end_time": "1:00 PM"
+    },
+    {
       "id": "livewhale_20270126T200000Z-341015@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -8756,6 +9630,41 @@
       "url": "https://events.berkeley.edu/recsports/event/341015-lap-swim",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270126T200000Z-341160@events.berkeley.edu",
+      "title": "PHYSED 4 010 24397 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-26",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 010 24397 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341160-physed-4-010-24397-2272",
+      "source": "livewhale",
+      "end_time": "1:59 PM"
+    },
+    {
+      "id": "berkeley_law_784883",
+      "title": "[ASP] NextGen UBE Early Bar Study",
+      "organizer": "Academic Skills Program",
+      "date": "2027-01-26",
+      "time": "1:00 PM",
+      "location": "Virtual (Zoom)",
+      "description": "Curious about early prep for the NextGen Uniform bar exam? We will provide an overview of the bar exam and some ideas for getting an early start. The workshop will be held via Zoom, but Room 141 is available if you need a quiet place on campus to join the meeting.\n\nThis workshop will be recorded. To receive the Zoom link, recording, and slides, as well as other bar-related information, please sign up for the bar study email list.\n\nAll Berkeley Law students who are planning to take a bar exam in July 2027 are welcome to sign up and attend.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-nextgen-ube-early-bar-study/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20270126T220000Z-337993@events.berkeley.edu",
@@ -8775,6 +9684,22 @@
       "url": "https://events.berkeley.edu/ttp/event/337993-california-mutcd-overview-and-updates",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270127T000000Z-341330@events.berkeley.edu",
+      "title": "BSL Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-26",
+      "time": "4:00 PM",
+      "location": "McCone 220",
+      "description": "Join us for our weekly BSL seminars, beginning at 4:00 p.m. in 220 McCone Hall.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341330-bsl-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270127T000000Z-341014@events.berkeley.edu",
@@ -8900,6 +9825,22 @@
       "end_time": "4:30 PM"
     },
     {
+      "id": "livewhale_20270127T190000Z-341159@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-27",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341159-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
+    },
+    {
       "id": "livewhale_20270127T193000Z-341012@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -8916,7 +9857,7 @@
       "end_time": "1:15 PM"
     },
     {
-      "id": "livewhale_20270127T200000Z-338838@events.berkeley.edu",
+      "id": "livewhale_20270127T200000Z-339440@events.berkeley.edu",
       "title": "2027 Botstiber Lecture in Austrian Studies: Rereading the Sphinx - The Queer History of Early Psychoanalysis",
       "organizer": "Institute of European Studies",
       "date": "2027-01-27",
@@ -8930,7 +9871,7 @@
       "topics": [
         "history-humanities"
       ],
-      "url": "https://events.berkeley.edu/ies/event/338838-2027-botstiber-lecture-in-austrian-studies",
+      "url": "https://events.berkeley.edu/live/events/338838-2027-botstiber-lecture-in-austrian-studies",
       "source": "livewhale",
       "end_time": "2:00 PM"
     },
@@ -8994,22 +9935,20 @@
       "end_time": "3:00 PM"
     },
     {
-      "id": "livewhale_20270127T200000Z-329997@events.berkeley.edu",
-      "title": "Lecture | The Invention of the Fertile Crescent: Historical Lessons from American Orientalism",
-      "organizer": "CMES",
+      "id": "livewhale_20270127T200000Z-341158@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
       "date": "2027-01-27",
       "time": "12:00 PM",
-      "location": "Center for Middle Eastern Studies",
-      "description": "Abstract: During five decades that spanned the turn of the twentieth century (about 1870 to 1920), a tradition of oriental scholarship took firm root in the United States. American orientalists conducted rigorous research into the history and languages of the ancient Near East. These scholars were early defenders of a modern liberal education in the United States. They invented the idea of \"Western civilization\" and argued that the origins of the West lay in the ancient Orient. They coined the concept of the \"fertile crescent\" to suggest that the lands of the Near East gently nurtured humanity in its early days, \"cradling\" civilization in the nascent stage. This lecture will examine American orientalism's quest to find historical, rather than biblical, origin stories for humanity. In the orientalist scheme, the civilizations of the East were the first to develop monotheistic religion and thus to foster humankind's capacity for empathy. Empathy, in turn, played an essential role in the functioning of democratic society in the modern West.\nBio: Serena Shah is a PhD candidate in U.S. History at Stanford University. She works on the history of ideas and the production of knowledge in major American cultural institutions, especially universities and museums. Her dissertation examines the uses of American oriental scholarship for liberal education in the fin-de-siècle United States. Serena also broadly studies Americans' ideas about antiquity in the nineteenth century; she is in the process of publishing a research article on Greek and Roman slave-naming practices in the antebellum era. She received her A.B. (summa cum laude, Phi Beta Kappa) from Harvard University in 2021 and her M.A. in History from Stanford in 2023.",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
       "tags": [
-        "Academic"
+        "Sports"
       ],
-      "topics": [
-        "history-humanities"
-      ],
-      "url": "https://events.berkeley.edu/CMES/event/329997-lecture-the-invention-of-the-fertile-crescent",
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341158-physed-4-002-23963-2272",
       "source": "livewhale",
-      "end_time": "1:00 PM"
+      "end_time": "12:59 PM"
     },
     {
       "id": "livewhale_20270127T200000Z-339864@events.berkeley.edu",
@@ -9048,6 +9987,22 @@
       "end_time": "2:00 PM"
     },
     {
+      "id": "livewhale_20270127T211000Z-341303@events.berkeley.edu",
+      "title": "CIPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-27",
+      "time": "1:10 PM",
+      "location": "131 Campbell Hall",
+      "description": "Wednesdays 1:10-2:00 PM. In-person talks will be in 131 Campbell Hall. Typically we will provide a simple lunch from 12:45-1:05.\nFor a Zoom link to the meeting please contact: militzer @ berkeley . edu",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341303-cips-seminar",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
       "id": "livewhale_20270127T233000Z-326609@events.berkeley.edu",
       "title": "Andrea Gomez: CDP Seminar",
       "organizer": "Molecular & Cell Biology",
@@ -9081,6 +10036,24 @@
       "url": "https://events.berkeley.edu/recsports/event/341010-lap-swim",
       "source": "livewhale",
       "end_time": "8:00 PM"
+    },
+    {
+      "id": "livewhale_20270128T000000Z-329997@events.berkeley.edu",
+      "title": "Lecture | The Invention of the Fertile Crescent: Historical Lessons from American Orientalism",
+      "organizer": "CMES",
+      "date": "2027-01-27",
+      "time": "4:00 PM",
+      "location": "Center for Middle Eastern Studies",
+      "description": "Abstract: During five decades that spanned the turn of the twentieth century (about 1870 to 1920), a tradition of oriental scholarship took firm root in the United States. American orientalists conducted rigorous research into the history and languages of the ancient Near East. These scholars were early defenders of a modern liberal education in the United States. They invented the idea of \"Western civilization\" and argued that the origins of the West lay in the ancient Orient. They coined the concept of the \"fertile crescent\" to suggest that the lands of the Near East gently nurtured humanity in its early days, \"cradling\" civilization in the nascent stage. This lecture will examine American orientalism's quest to find historical, rather than biblical, origin stories for humanity. In the orientalist scheme, the civilizations of the East were the first to develop monotheistic religion and thus to foster humankind's capacity for empathy. Empathy, in turn, played an essential role in the functioning of democratic society in the modern West.\nBio: Serena Shah is a PhD candidate in U.S. History at Stanford University. She works on the history of ideas and the production of knowledge in major American cultural institutions, especially universities and museums. Her dissertation examines the uses of American oriental scholarship for liberal education in the fin-de-siècle United States. Serena also broadly studies Americans' ideas about antiquity in the nineteenth century; she is in the process of publishing a research article on Greek and Roman slave-naming practices in the antebellum era. She received her A.B. (summa cum laude, Phi Beta Kappa) from Harvard University in 2021 and her M.A. in History from Stanford in 2023.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "history-humanities"
+      ],
+      "url": "https://events.berkeley.edu/CMES/event/329997-lecture-the-invention-of-the-fertile-crescent",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270128T000000Z-337733@events.berkeley.edu",
@@ -9170,6 +10143,22 @@
       "url": "https://events.berkeley.edu/recsports/event/341009-lap-swim",
       "source": "livewhale",
       "end_time": "9:00 AM"
+    },
+    {
+      "id": "livewhale_20270128T150000Z-341361@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-28",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341361-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
     },
     {
       "id": "livewhale_20270128T150000Z-341101@events.berkeley.edu",
@@ -9274,7 +10263,7 @@
       "end_time": "12:00 PM"
     },
     {
-      "id": "livewhale_20270128T200000Z-339438@events.berkeley.edu",
+      "id": "livewhale_20270128T200000Z-339705@events.berkeley.edu",
       "title": "David Oppenheimer | The Diversity Principle's Transatlantic Journey",
       "organizer": "Institute of European Studies",
       "date": "2027-01-28",
@@ -9290,7 +10279,7 @@
         "history-humanities",
         "health-medicine"
       ],
-      "url": "https://events.berkeley.edu/ies/event/339438-david-oppenheimer-the-diversity-principles-transatlan",
+      "url": "https://events.berkeley.edu/live/events/339438-david-oppenheimer-the-diversity-principles-transatlan",
       "source": "livewhale",
       "end_time": "1:00 PM"
     },
@@ -9349,6 +10338,22 @@
       "end_time": "5:00 PM"
     },
     {
+      "id": "livewhale_20270128T230000Z-341360@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-28",
+      "time": "3:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341360-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270128T233000Z-338385@events.berkeley.edu",
       "title": "Cris Niell: Neuroscience Seminar Series",
       "organizer": "Neuroscience",
@@ -9367,6 +10372,23 @@
       "url": "https://events.berkeley.edu/live/events/338381-cris-niell-neuroscience-seminar-series",
       "source": "livewhale",
       "end_time": "4:30 PM"
+    },
+    {
+      "id": "livewhale_20270128T234500Z-341176@events.berkeley.edu",
+      "title": "EPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-01-28",
+      "time": "3:45 PM",
+      "location": "McCone 141",
+      "description": "Join us for our weekly EPS seminars, beginning at 3:45pm. in 141 McCone Hall. Refreshments will be served beforehand, from 3:00–3:30pm in McCone 340. A reception will follow the seminar on the 5th-floor balcony.",
+      "tags": [
+        "Academic",
+        "Student Life"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341176-eps-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270129T000000Z-337372@events.berkeley.edu",
@@ -9556,6 +10578,38 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270129T150000Z-341358@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-29",
+      "time": "7:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341358-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "6:00 PM"
+    },
+    {
+      "id": "livewhale_20270129T150000Z-341359@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-29",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341359-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270129T150000Z-341099@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -9613,6 +10667,25 @@
         }
       ],
       "end_time": "1:00 PM"
+    },
+    {
+      "id": "berkeley_law_784809",
+      "title": "[ASP] Learning from Past Exams",
+      "organizer": "Academic Skills Program",
+      "date": "2027-01-29",
+      "time": "11:30 AM",
+      "location": "170 Law Building",
+      "description": "Your past exams aren’t just grades—they’re data. Come to this workshop hosted by the Academic Skills Program on turning past exams into a game plan. We will help you understand how to decode feedback, identify areas for improvement, and make a study plan to target what needs work.\n\nMove beyond the grades and turn last semester’s stress into this semester’s success.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, January 25, and Friday, January 29. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-learning-from-past-exams-3/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270129T193000Z-341004@events.berkeley.edu",
@@ -9924,6 +10997,38 @@
       ]
     },
     {
+      "id": "livewhale_20270130T160000Z-341356@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-30",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341356-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270130T160000Z-341357@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-30",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341357-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270130T160000Z-341098@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -10145,6 +11250,38 @@
           "url": "https://admin.calbears.com/calendar.aspx?game_id=39274&sport_id=11"
         }
       ]
+    },
+    {
+      "id": "livewhale_20270131T160000Z-341354@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-31",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341354-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
+      "id": "livewhale_20270131T160000Z-341355@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-01-31",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341355-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
     },
     {
       "id": "livewhale_20270131T160000Z-341097@events.berkeley.edu",
@@ -10470,6 +11607,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270201T150000Z-341353@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-01",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341353-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270201T150000Z-341096@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -10541,6 +11694,41 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270201T190000Z-341157@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-01",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341157-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
+    },
+    {
+      "id": "berkeley_law_784814",
+      "title": "[ASP] Rethinking Your Study Strategies",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-01",
+      "time": "11:30 AM",
+      "location": "130 Law Building",
+      "description": "New semester, new syllabus, same study habits? Let’s fix that. This workshop is an opportunity to reflect on last semester. What went well? Is there anything you would like to change this semester? We’ll discuss study strategies, time management, and how to make adjustments.\n\nLeave with a realistic plan for the spring, permission to ditch what’s not working, and “I got this!” energy.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, February 1, and Friday, February 5. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-rethinking-your-study-strategies-2/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270201T193000Z-340994@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -10573,6 +11761,22 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270201T200000Z-341156@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-01",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341156-physed-4-002-23963-2272",
+      "source": "livewhale",
+      "end_time": "12:59 PM"
+    },
+    {
       "id": "livewhale_20270201T220000Z-337997@events.berkeley.edu",
       "title": "Bikeway Facility and Master Planning",
       "organizer": "Technology Transfer Program",
@@ -10592,6 +11796,22 @@
       "url": "https://events.berkeley.edu/ttp/event/337997-bikeway-facility-and-master-planning",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270201T220000Z-341352@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-01",
+      "time": "2:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341352-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
     },
     {
       "id": "livewhale_20270201T220000Z-340462@events.berkeley.edu",
@@ -10663,6 +11883,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270202T150000Z-341351@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-02",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341351-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270202T150000Z-341095@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -10695,6 +11931,22 @@
       "url": "https://events.berkeley.edu/hr/event/336375-bpm-202-communicating-with-impact",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270202T180000Z-341155@events.berkeley.edu",
+      "title": "PHYSED 3 016 23968 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-02",
+      "time": "10:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 3 016 23968 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341155-physed-3-016-23968-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
     },
     {
       "id": "livewhale_20270202T180000Z-340759@events.berkeley.edu",
@@ -10767,6 +12019,22 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270202T200000Z-341154@events.berkeley.edu",
+      "title": "PHYSED 4 010 24397 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-02",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 010 24397 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341154-physed-4-010-24397-2272",
+      "source": "livewhale",
+      "end_time": "1:59 PM"
+    },
+    {
       "id": "berkeley_law_784558",
       "title": "Spring SLPS New Participant Legal Ethics Training",
       "organizer": "Pro Bono Program",
@@ -10784,6 +12052,57 @@
       "url": "https://www.law.berkeley.edu/event/spring-slps-new-participant-legal-ethics-training/",
       "source": "berkeley_law",
       "end_time": "2:00 PM"
+    },
+    {
+      "id": "berkeley_law_784888",
+      "title": "[ASP] CA Bar & Legacy UBE Early Bar Study",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-02",
+      "time": "1:00 PM",
+      "location": "Virtual (Zoom)",
+      "description": "Curious about early prep for the California bar exam or the Uniform bar exam? We will provide an overview of the bar exam and some ideas for getting an early start. The workshop will be held via Zoom, but Room 141 is available if you need a quiet place on campus to join the meeting.\n\nThis workshop will be recorded. To receive the Zoom link, recording, and slides, as well as other bar-related information, please sign up for the bar study email list.\n\nAll Berkeley Law students who are planning to take a bar exam in July 2027 are welcome to sign up and attend.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-ca-bar-legacy-ube-early-bar-study/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270202T230000Z-341350@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-02",
+      "time": "3:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341350-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
+      "id": "livewhale_20270203T000000Z-341318@events.berkeley.edu",
+      "title": "BSL Seminar",
+      "organizer": "EPS",
+      "date": "2027-02-02",
+      "time": "4:00 PM",
+      "location": "McCone 220",
+      "description": "Join us for our weekly BSL seminars, beginning at 4:00 p.m. in 220 McCone Hall.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341318-bsl-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270203T000000Z-340510@events.berkeley.edu",
@@ -10891,6 +12210,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270203T150000Z-341349@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-03",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341349-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270203T150000Z-341093@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -10905,6 +12240,22 @@
       "url": "https://events.berkeley.edu/recsports/event/341093-open-rec-volleyball",
       "source": "livewhale",
       "end_time": "10:30 PM"
+    },
+    {
+      "id": "livewhale_20270203T190000Z-341153@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-03",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341153-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
     },
     {
       "id": "livewhale_20270203T193000Z-340986@events.berkeley.edu",
@@ -10959,6 +12310,22 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "livewhale_20270203T200000Z-341152@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-03",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341152-physed-4-002-23963-2272",
+      "source": "livewhale",
+      "end_time": "12:59 PM"
+    },
+    {
       "id": "livewhale_20270203T200000Z-340655@events.berkeley.edu",
       "title": "Student Union Open House",
       "organizer": "Student Environmental Resource Center",
@@ -10976,6 +12343,38 @@
       "url": "https://events.berkeley.edu/serc/event/340655-student-union-open-house",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270203T211000Z-341304@events.berkeley.edu",
+      "title": "CIPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-02-03",
+      "time": "1:10 PM",
+      "location": "131 Campbell Hall",
+      "description": "Wednesdays 1:10-2:00 PM. In-person talks will be in 131 Campbell Hall. Typically we will provide a simple lunch from 12:45-1:05.\nFor a Zoom link to the meeting please contact: militzer @ berkeley . edu",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341304-cips-seminar",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270203T220000Z-341348@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-03",
+      "time": "2:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341348-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
     },
     {
       "id": "livewhale_20270204T000000Z-340984@events.berkeley.edu",
@@ -11090,6 +12489,22 @@
       "url": "https://events.berkeley.edu/recsports/event/340983-lap-swim",
       "source": "livewhale",
       "end_time": "9:00 AM"
+    },
+    {
+      "id": "livewhale_20270204T150000Z-341347@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-04",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341347-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
     },
     {
       "id": "livewhale_20270204T150000Z-341092@events.berkeley.edu",
@@ -11246,6 +12661,22 @@
       "end_time": "1:10 PM"
     },
     {
+      "id": "livewhale_20270204T230000Z-341346@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-04",
+      "time": "3:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341346-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270204T233000Z-338387@events.berkeley.edu",
       "title": "Attila Losonczy: Neuroscience Seminar Series",
       "organizer": "Neuroscience",
@@ -11264,6 +12695,23 @@
       "url": "https://events.berkeley.edu/live/events/338382-attila-losonczy-neuroscience-seminar-series",
       "source": "livewhale",
       "end_time": "4:30 PM"
+    },
+    {
+      "id": "livewhale_20270204T234500Z-341177@events.berkeley.edu",
+      "title": "EPS Seminar",
+      "organizer": "EPS",
+      "date": "2027-02-04",
+      "time": "3:45 PM",
+      "location": "McCone 141",
+      "description": "Join us for our weekly EPS seminars, beginning at 3:45pm. in 141 McCone Hall. Refreshments will be served beforehand, from 3:00–3:30pm in McCone 340. A reception will follow the seminar on the 5th-floor balcony.",
+      "tags": [
+        "Academic",
+        "Student Life"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/EPS/event/341177-eps-seminar",
+      "source": "livewhale",
+      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270205T000000Z-338274@events.berkeley.edu",
@@ -11470,6 +12918,38 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270205T150000Z-341344@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-05",
+      "time": "7:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341344-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "6:00 PM"
+    },
+    {
+      "id": "livewhale_20270205T150000Z-341345@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-05",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341345-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270205T150000Z-341090@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -11484,6 +12964,25 @@
       "url": "https://events.berkeley.edu/recsports/event/341090-open-rec-volleyball",
       "source": "livewhale",
       "end_time": "10:00 PM"
+    },
+    {
+      "id": "berkeley_law_784819",
+      "title": "[ASP] Rethinking Your Study Strategies",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-05",
+      "time": "11:30 AM",
+      "location": "170 Law Building",
+      "description": "New semester, new syllabus, same study habits? Let’s fix that. This workshop is an opportunity to reflect on last semester. What went well? Is there anything you would like to change this semester? We’ll discuss study strategies, time management, and how to make adjustments.\n\nLeave with a realistic plan for the spring, permission to ditch what’s not working, and “I got this!” energy.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, February 1, and Friday, February 5. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-rethinking-your-study-strategies-3/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270205T193000Z-340976@events.berkeley.edu",
@@ -11734,6 +13233,38 @@
       ]
     },
     {
+      "id": "livewhale_20270206T160000Z-341342@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-06",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341342-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "2:00 PM"
+    },
+    {
+      "id": "livewhale_20270206T160000Z-341343@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-06",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341343-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "5:30 PM"
+    },
+    {
       "id": "livewhale_20270206T170000Z-340201@events.berkeley.edu",
       "title": "California Men's Basketball at Clemson",
       "organizer": "Cal Athletics",
@@ -11951,6 +13482,38 @@
       "end_time": "9:00 PM"
     },
     {
+      "id": "livewhale_20270207T160000Z-341340@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-07",
+      "time": "8:00 AM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341340-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
+    },
+    {
+      "id": "livewhale_20270207T160000Z-341341@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-07",
+      "time": "8:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341341-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270207T180000Z-340971@events.berkeley.edu",
       "title": "Lap Swim",
       "organizer": "Recreational Sports",
@@ -12138,6 +13701,22 @@
       "end_time": "9:00 AM"
     },
     {
+      "id": "livewhale_20270208T150000Z-341339@events.berkeley.edu",
+      "title": "Open Rec Climbing",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-08",
+      "time": "7:00 AM",
+      "location": "RSF Climbing Wall - Bouldering",
+      "description": "Open Rec Climbing",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341339-open-rec-climbing",
+      "source": "livewhale",
+      "end_time": "10:30 PM"
+    },
+    {
       "id": "livewhale_20270208T150000Z-341088@events.berkeley.edu",
       "title": "Open Rec Volleyball",
       "organizer": "Recreational Sports",
@@ -12172,6 +13751,25 @@
       "end_time": "10:00 AM"
     },
     {
+      "id": "livewhale_20270208T170000Z-341144@events.berkeley.edu",
+      "title": "Probabilistic Operator Algebra Seminar: The invariant subspace problem",
+      "organizer": "Department of Mathematics",
+      "date": "2027-02-08",
+      "time": "9:00 AM",
+      "location": "to attend via Zoom email David Jekel (djekel@uottawa.ca) remote on-line talk",
+      "description": "Speaker: Hari Bercovici, Indiana University at BloomingtonA recent preprint by Claude (Anthropic) describes the construction of a bounded Hilbert space operator that has no invariant subspace. The example is a limit of cyclic nilpotent matrices of increasing sizes. I will provide the details of the construction, extracting the relevant ideas. The fact that a noninvertible transitive operator is necessarily a norm limit of nilpotent operators was established by Apostol and Voiculescu in 1976.",
+      "tags": [
+        "Science & Tech",
+        "Academic"
+      ],
+      "topics": [
+        "physics-math-quantum"
+      ],
+      "url": "https://events.berkeley.edu/math/event/341144-probabilistic-operator-algebra-seminar-the",
+      "source": "livewhale",
+      "end_time": "10:15 AM"
+    },
+    {
       "id": "livewhale_20270208T180000Z-321915@events.berkeley.edu",
       "title": "CRG's Writers' Space",
       "organizer": "Center for Race and Gender",
@@ -12188,6 +13786,41 @@
       "url": "https://events.berkeley.edu/crg/event/321915-crgs-writers-space",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270208T190000Z-341151@events.berkeley.edu",
+      "title": "PHYSED 2 002 33702 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-08",
+      "time": "11:00 AM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 2 002 33702 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341151-physed-2-002-33702-2272",
+      "source": "livewhale",
+      "end_time": "11:59 AM"
+    },
+    {
+      "id": "berkeley_law_784824",
+      "title": "[ASP] Effective Exam Preparation Workshop",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-08",
+      "time": "11:30 AM",
+      "location": "130 Law Building",
+      "description": "Take control of your spring semester. Come to our workshop where we will discuss how to build sustainable routines that will help you organize the chaos. Think study strategies that are efficient and fit real life, designed to help protect your peace.\n\nStep out of your steady stress era, and step into your steady confidence era.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, February 8, and Friday, February 12. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-effective-exam-preparation-workshop/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270208T193000Z-340968@events.berkeley.edu",
@@ -12220,6 +13853,38 @@
       "url": "https://events.berkeley.edu/recsports/event/340967-lap-swim",
       "source": "livewhale",
       "end_time": "3:00 PM"
+    },
+    {
+      "id": "livewhale_20270208T200000Z-341150@events.berkeley.edu",
+      "title": "PHYSED 4 002 23963 2272",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-08",
+      "time": "12:00 PM",
+      "location": "Recreational Sports Facility, Fieldhouse",
+      "description": "PHYSED 4 002 23963 2272",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341150-physed-4-002-23963-2272",
+      "source": "livewhale",
+      "end_time": "12:59 PM"
+    },
+    {
+      "id": "livewhale_20270208T220000Z-341338@events.berkeley.edu",
+      "title": "Open Rec Badminton",
+      "organizer": "Recreational Sports",
+      "date": "2027-02-08",
+      "time": "2:00 PM",
+      "location": "RSF Fieldhouse Court C",
+      "description": "Open Rec Badminton",
+      "tags": [
+        "Sports"
+      ],
+      "topics": [],
+      "url": "https://events.berkeley.edu/recsports/event/341338-open-rec-badminton",
+      "source": "livewhale",
+      "end_time": "10:00 PM"
     },
     {
       "id": "livewhale_20270208T220000Z-340463@events.berkeley.edu",
@@ -12271,6 +13936,24 @@
       "url": "https://events.berkeley.edu/chem/event/317693-physical-chemistry-seminar",
       "source": "livewhale",
       "end_time": "5:00 PM"
+    },
+    {
+      "id": "berkeley_law_785074",
+      "title": "Tax Filing 101",
+      "organizer": "Financial Aid",
+      "date": "2027-02-10",
+      "time": "1:00 AM",
+      "location": "Virtual (Zoom)",
+      "description": "Are you a current UC Berkeley Law Student? Please join the Law Financial Aid Office and AccessLex Institute for a 1-hour webinar to learn more about filing a U.S. tax return as a student. Please scan the QR code on the flyer or click register here.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/tax-filing-101/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20270210T200000Z-339655@events.berkeley.edu",
@@ -12515,24 +14198,6 @@
       "end_time": "5:00 PM"
     },
     {
-      "id": "livewhale_20270212T010000Z-338093@events.berkeley.edu",
-      "title": "2027 Khyentse Lecture - Spiritual Songs (mGur) within the Tibetan Kagyupa Traditions: Genre, Functions, and Contexts",
-      "organizer": "Buddhist Studies",
-      "date": "2027-02-11",
-      "time": "5:00 PM",
-      "location": "Alumni House, Toll Room, UC Berkeley",
-      "description": "Songs of realization are wide-spread on the Tibetan plateau (and beyond), forming an essential textual genre situated between local oral song-culture, Indian song poems (dohā), expression of realization, practical advice to students, and autobiographical story-telling. Being popular in manifold Tibetan traditions, they became particularly vital for the Kagyupa as propagated in the Collected Songs of Milarepa by its editor Tsangnyön Heruka (1452–1507). Previous studies have started to address the genre (R. Jackson 1996, Gamble 2015) and/or analyzed specific corpora (Sørensen 1990, Sujata 2005). This paper aims to advance our knowledge by outlining further details of their genre and style, paying close attention to their function, intended audience, and production. Based on a systematic examination of the Songs of Karma Thrinlepa (14561539), it contextualizes them within Kagyupa traditions of the 11th–16th centuries, traces potential forerunners, and presents examples and patterns. Thus, the research wishes to contribute to a more nuanced understanding of the genre while presenting insights into Tibetan religious life and doctrines.\nJim Rheingans is Professor for Tibetan Studies at the University of Vienna. Next to postdoctoral research at the University of Hamburg, he has taught at the University of Bonn and Copenhagen. From 2017 to 2023, he worked as Senior Lecturer for Tibetan Buddhism at the University of Sydney, contributing to building up the program. His research focuses on the religious history of the Tibetan plateau with a focus Buddhist meditative traditions and Tibetan literary genres; he is also interested in interdisciplinary collaborations. Recent publications include the monographs The Eighth Karmapa's Life and His Interpretation of the Great Seal (2017) and The Life and Works of the First Karma phrin las pa (1456–1539) (2021).",
-      "tags": [
-        "Academic"
-      ],
-      "topics": [
-        "history-humanities"
-      ],
-      "url": "https://events.berkeley.edu/bs/event/338093-2027-khyentse-lecture-spiritual-songs-mgur-within-the",
-      "source": "livewhale",
-      "end_time": "6:00 PM"
-    },
-    {
       "id": "calbears_vcal_39027-admin.calbears.com",
       "title": "California Women's Basketball at Stanford",
       "organizer": "Cal Athletics",
@@ -12595,6 +14260,25 @@
       "topics": [],
       "url": "https://admin.calbears.com/calendar.aspx?game_id=39306&sport_id=36",
       "source": "calbears"
+    },
+    {
+      "id": "berkeley_law_784829",
+      "title": "[ASP] Effective Exam Preparation Workshop",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-12",
+      "time": "11:30 AM",
+      "location": "170 Law Building",
+      "description": "Take control of your spring semester. Come to our workshop where we will discuss how to build sustainable routines that will help you organize the chaos. Think study strategies that are efficient and fit real life, designed to help protect your peace.\n\nStep out of your steady stress era, and step into your steady confidence era.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, February 8, and Friday, February 12. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-effective-exam-preparation-workshop-2/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "calbears_vcal_39308-admin.calbears.com",
@@ -12660,25 +14344,6 @@
       "url": "https://admin.calbears.com/calendar.aspx?game_id=39218&sport_id=18",
       "source": "calbears",
       "end_time": "8:30 PM"
-    },
-    {
-      "id": "livewhale_20270213T030000Z-338827@events.berkeley.edu",
-      "title": "Film Screening: Stalker",
-      "organizer": "BAMPFA",
-      "date": "2027-02-12",
-      "time": "7:00 PM",
-      "location": "BAMPFA",
-      "description": "Digital Restoration A sci-fi tale that unwinds in the environs of the soul takes the form of a nightmarish quest for nothing less than truth itself. A writer and a scientist follow a shaven-headed \"stalker\" into forbidden territory, a dangerous wilderness known as the Zone. Andrei Tarkovsky forces—or perhaps allows—\"reality\" to yield abstract images of startling originality, and his vision of landscape is nothing less than truly mystical: these are places to be found only in humankind's spiritual Baedeker. Tarkovsky was a director who truly grasped the aesthetic power of color, and this unforgettable pilgrimage is bathed in eerie sepia hues.",
-      "tags": [
-        "Arts"
-      ],
-      "topics": [
-        "history-humanities",
-        "film"
-      ],
-      "url": "https://events.berkeley.edu/live/events/338333-film-screening-stalker",
-      "source": "livewhale",
-      "end_time": "8:00 PM"
     },
     {
       "id": "bampfa_stalker::2027-02-12",
@@ -13277,6 +14942,25 @@
       "end_time": "12:30 PM"
     },
     {
+      "id": "berkeley_law_784834",
+      "title": "[ASP] Exam Workshop",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-18",
+      "time": "11:30 AM",
+      "location": "140 Law Building",
+      "description": "Don’t let spring finals sneak up on you. Come to our workshop where we will discuss how to tackle essays, multiple choice, and those curveball policy questions. Best part? We’ll work through live questions together in a low-stakes environment. Consider this your co-op mode. Pull up to refine your approach, shake off the test anxiety, and build your confidence.\n\nWalk into your spring finals completely unbothered.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Thursday, February 18, and Friday, February 19. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-exam-workshop/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "bampfa_everlasting-moments::2027-02-18",
       "title": "Everlasting Moments",
       "organizer": "BAMPFA",
@@ -13368,7 +15052,7 @@
       "end_time": "7:00 PM"
     },
     {
-      "id": "livewhale_20270219T010000Z-332525@events.berkeley.edu",
+      "id": "livewhale_20270219T010000Z-339706@events.berkeley.edu",
       "title": "Elena Kempf | Law Between Suffering and Catastrophe: Prohibiting Weapons in the Machine Age",
       "organizer": "Institute of European Studies",
       "date": "2027-02-18",
@@ -13382,7 +15066,7 @@
         "law",
         "history-humanities"
       ],
-      "url": "https://events.berkeley.edu/ies/event/332525-elena-kempf-law-between-suffering-and-catastrophe-pro",
+      "url": "https://events.berkeley.edu/live/events/332525-elena-kempf-law-between-suffering-and-catastrophe-pro",
       "source": "livewhale",
       "end_time": "6:00 PM"
     },
@@ -13427,6 +15111,25 @@
         "2027-02-20",
         "2027-02-21"
       ]
+    },
+    {
+      "id": "berkeley_law_784839",
+      "title": "[ASP] Exam Workshop",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-19",
+      "time": "11:30 AM",
+      "location": "140 Law Building",
+      "description": "Don’t let spring finals sneak up on you. Come to our workshop where we will discuss how to tackle essays, multiple choice, and those curveball policy questions. Best part? We’ll work through live questions together in a low-stakes environment. Consider this your co-op mode. Pull up to refine your approach, shake off the test anxiety, and build your confidence.\n\nWalk into your spring finals completely unbothered.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Thursday, February 18, and Friday, February 19. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-exam-workshop-2/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "bampfa_heaven-can-wait::2027-02-19",
@@ -13980,6 +15683,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_10005675",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-02-22",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-2/2027-02-22/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "calbears_vcal_39164-admin.calbears.com",
       "title": "California Baseball vs UC Irvine",
       "organizer": "Cal Athletics",
@@ -14202,42 +15923,6 @@
       "url": "https://events.berkeley.edu/chem/event/327561-graduate-research-seminar",
       "source": "livewhale",
       "end_time": "12:30 PM"
-    },
-    {
-      "id": "livewhale_20270225T210000Z-340690@events.berkeley.edu",
-      "title": "Book Talk: Standardizing Empire by Patrick Chung",
-      "organizer": "Ethnic",
-      "date": "2027-02-25",
-      "time": "1:00 PM",
-      "location": "Social Sciences Building, Room 554 - Barbara Christian Room",
-      "description": "How did the U.S. military remake global capitalism? Join us for a book talk with historian Patrick Chung as he reveals how the Cold War expansion of U.S. military bases created \"military-industrial capitalism\"—a system that fueled both South Korea's rise as an industrial powerhouse and the decline of U.S. manufacturing.",
-      "tags": [
-        "Academic"
-      ],
-      "topics": [
-        "social-sciences"
-      ],
-      "url": "https://events.berkeley.edu/live/events/340636-book-talk-standardizing-empire-by-patrick-chung",
-      "source": "livewhale",
-      "end_time": "2:30 PM"
-    },
-    {
-      "id": "livewhale_20270225T233000Z-339832@events.berkeley.edu",
-      "title": "US Empire and the Pacific",
-      "organizer": "Ethnic",
-      "date": "2027-02-25",
-      "time": "3:30 PM",
-      "location": "Social Sciences Building, Room 554 - Barbara Christian Room",
-      "description": "Join historians Moon-Ho Jung (Menace to Empire, 2022) and Patrick Chung (Standardizing Empire, 2026) for a collaborative exploration of theoretical and methodological interventions in the study of US imperialism across the Pacific world. Featuring author readings from their latest introductory chapters, a moderated dialogue on methodological approaches, and an audience Q&A session.",
-      "tags": [
-        "Academic"
-      ],
-      "topics": [
-        "social-sciences"
-      ],
-      "url": "https://events.berkeley.edu/live/events/339621-us-empire-and-the-pacific",
-      "source": "livewhale",
-      "end_time": "5:00 PM"
     },
     {
       "id": "livewhale_20270226T000000Z-327559@events.berkeley.edu",
@@ -14887,6 +16572,25 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_784844",
+      "title": "[ASP] Memorization Strategies for Closed-Book Exams",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-01",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "Closed book exams mean that your memory is your outline. In this workshop, the ASP team will provide evidence-based strategies to help you retain and retrieve everything you need to know for exams. Think active recall and spaced repetition, not reading and re-reading your casebook or outline.\n\nNo blanking mid-exam. Let’s make your outlines obsolete (in a good way).\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, March 1, and Friday, March 5. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-memorization-strategies-for-closed-book-exams-3/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270302T000000Z-321965@events.berkeley.edu",
       "title": "Rachel Klevit: BTP/SQB Seminar",
       "organizer": "Department of Chemistry",
@@ -15233,6 +16937,25 @@
       "url": "https://events.berkeley.edu/live/events/329110-51st-berkeley-stanford-conference-desire-dissent",
       "source": "livewhale",
       "end_time": "5:30 PM"
+    },
+    {
+      "id": "berkeley_law_784851",
+      "title": "[ASP] Memorization Strategies for Closed-Book Exams",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-05",
+      "time": "11:30 AM",
+      "location": "140 Law Building",
+      "description": "Closed book exams mean that your memory is your outline. In this workshop, the ASP team will provide evidence-based strategies to help you retain and retrieve everything you need to know for exams. Think active recall and spaced repetition, not reading and re-reading your casebook or outline.\n\nNo blanking mid-exam. Let’s make your outlines obsolete (in a good way).\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, March 1, and Friday, March 5. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-memorization-strategies-for-closed-book-exams-4/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270305T220000Z-340810@events.berkeley.edu",
@@ -15667,6 +17390,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_10005684",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-08",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-2/2027-03-08/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270309T000000Z-321966@events.berkeley.edu",
       "title": "Yuan He: BTP/SQB Seminar",
       "organizer": "Department of Chemistry",
@@ -15785,7 +17526,7 @@
       "end_time": "7:00 PM"
     },
     {
-      "id": "livewhale_20270310T010000Z-340940@events.berkeley.edu",
+      "id": "livewhale_20270310T010000Z-340805@events.berkeley.edu",
       "title": "Una's Lecture: Hortense Spillers",
       "organizer": "Townsend",
       "date": "2027-03-09",
@@ -15798,7 +17539,7 @@
       "topics": [
         "history-humanities"
       ],
-      "url": "https://events.berkeley.edu/live/events/340805-unas-lecture-hortense-spillers",
+      "url": "https://events.berkeley.edu/townsend/event/340805-unas-lecture-hortense-spillers",
       "source": "livewhale",
       "end_time": "6:00 PM"
     },
@@ -15898,7 +17639,7 @@
       "end_time": "12:30 PM"
     },
     {
-      "id": "livewhale_20270311T200000Z-338984@events.berkeley.edu",
+      "id": "livewhale_20270311T200000Z-339707@events.berkeley.edu",
       "title": "Christina Gerhardt | Atlantis: An Atlas of Cities and Sea Level Rise",
       "organizer": "Institute of European Studies",
       "date": "2027-03-11",
@@ -15913,7 +17654,7 @@
         "climate-energy",
         "history-humanities"
       ],
-      "url": "https://events.berkeley.edu/ies/event/338984-christina-gerhardt-atlantis-an-atlas-of-cities",
+      "url": "https://events.berkeley.edu/live/events/338984-christina-gerhardt-atlantis-an-atlas-of-cities",
       "source": "livewhale",
       "end_time": "1:00 PM"
     },
@@ -16324,6 +18065,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_10005685",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-15",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-2/2027-03-15/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270315T230000Z-321967@events.berkeley.edu",
       "title": "Julie Theriot: Structural & Quantitative Biology Seminar",
       "organizer": "Department of Chemistry",
@@ -16464,6 +18223,25 @@
       "url": "https://events.berkeley.edu/live/events/337564-kenneth-greene-against-the-machine-why-party",
       "source": "livewhale",
       "end_time": "5:30 PM"
+    },
+    {
+      "id": "livewhale_20270318T000000Z-340947@events.berkeley.edu",
+      "title": "Writing Hurts: Wendy Brown in Conversation with Ramona Naddaff",
+      "organizer": "Townsend",
+      "date": "2027-03-17",
+      "time": "5:00 PM",
+      "location": "Morrison Library",
+      "description": "Wendy Brown (Political Science) is a political theorist and author known for her influential work on democracy, political power, and the effects of neoliberalism and its afterlives. Her scholarship explores the relationship between political identity, citizenship, and governing, with particular attention to powers unique to our era and the predicaments they generate for democratic thought and practice. A central concern of Brown's scholarship is the transformation of democracy under neoliberalism, a form of governing reason in which market principles are extended to everything and everyone. She argues that this shift does more than reorganize economies: it changes how individuals, institutions (like universities), and states understand their purposes and ambitions. Her work invites readers to understand today's \"crises of democracy\" as emerging in part from neoliberal effects, and not only economic ones. Brown is the author or co-author of a dozen books, including States of Injury: Power and Freedom in Late Modernity (1995), Regulating Aversion: Tolerance in the Age of Identity and Empire (2006), Walled States, Waning Sovereignty (2010), and Undoing the Demos: Neoliberalism's Stealth Revolution (2015) In the Ruins of Neoliberalism: The Rise of Antidemocratic Politics in the West (2019), and Nihilistic Times: Thinking with Max Weber (2023). Her thinking has also appeared in a range of public venues. After serving on the UC Berkeley faculty for 22 years, she spent five years on the faculty of the Institute for Advanced Study in Princeton. In conversation with Art of Writing founding director Ramona Naddaff (Rhetoric), Brown reflects on her approach to writing and discusses the intellectual curiosity and topical choices that draw her across disciplines and traditions. She considers the challenges of communicating difficult theoretical questions with both intellectual depth and clarity, as well as her growing interest in writing for an engaged public beyond the academic world. She also discusses how intensely painful writing can be for some authors, and why we humans should do it anyway. The Art of Writing Lecture is supported by a generous endowment created in memory of Michael Rogin, who taught political science at UC Berkeley for more than three decades.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "history-humanities",
+        "social-sciences"
+      ],
+      "url": "https://events.berkeley.edu/townsend/event/340947-writing-hurts-wendy-brown-in-conversation-with",
+      "source": "livewhale",
+      "end_time": "6:00 PM"
     },
     {
       "id": "livewhale_20270318T163000Z-331776@events.berkeley.edu",
@@ -16611,6 +18389,24 @@
       "url": "https://admin.calbears.com/calendar.aspx?game_id=39389&sport_id=28",
       "source": "calbears",
       "end_time": "1:00 PM"
+    },
+    {
+      "id": "berkeley_law_784926",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-19",
+      "time": "11:30 AM",
+      "location": "140 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-3/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270319T210000Z-340809@events.berkeley.edu",
@@ -17257,6 +19053,44 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_784856",
+      "title": "[ASP] Your Exams Game Plan + Getting Caught Up",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-29",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "Are you feeling behind in your classes or worried about having enough time to prepare for exams? If so, this is the workshop for you! It is easy to fall behind in law school, especially when there are other things happening in your life that require your time and attention. Join us to discuss a game plan for getting caught up and preparing for exams. Turn exam season into your season!\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, March 29, and Friday, April 2. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-exams-game-plan-getting-caught-up/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
+      "id": "berkeley_law_784899",
+      "title": "[ASP] NextGen UBE Bar Exam Basics & Preparing to Study",
+      "organizer": "Academic Skills Program",
+      "date": "2027-03-30",
+      "time": "1:00 PM",
+      "location": "Virtual (Zoom)",
+      "description": "Congratulations, Class of 2027! You are almost to the finish line! In this workshop, the ASP team will provide an overview of the NextGen Uniform bar exam and some ideas for preparing to study. The workshop will be held via Zoom (https://berkeley.zoom.us/j/92780949113), but Room 141 is available if you need a quiet place on campus to join the meeting.\n\nThis workshop will be recorded. To receive the Zoom link, recording, and slides, as well as other bar-related information, please sign up for the bar study email list.\n\nAll Berkeley Law students who are planning to take a bar exam in July 2027 are welcome to sign up and attend.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-nextgen-ube-bar-exam-basics-preparing-to-study/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
+    },
+    {
       "id": "calbears_vcal_39180-admin.calbears.com",
       "title": "California Baseball vs Sacramento State",
       "organizer": "Cal Athletics",
@@ -17442,6 +19276,25 @@
       "topics": [],
       "url": "https://admin.calbears.com/calendar.aspx?game_id=39320&sport_id=36",
       "source": "calbears"
+    },
+    {
+      "id": "berkeley_law_784861",
+      "title": "[ASP] Your Exams Game Plan + Getting Caught Up",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-02",
+      "time": "11:30 AM",
+      "location": "170 Law Building",
+      "description": "Are you feeling behind in your classes or worried about having enough time to prepare for exams? If so, this is the workshop for you! It is easy to fall behind in law school, especially when there are other things happening in your life that require your time and attention. Join us to discuss a game plan for getting caught up and preparing for exams. Turn exam season into your season!\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be served!\n\nThis workshop will be offered twice, on Monday, March 29, and Friday, April 2. It will not be recorded, but we would be happy to meet with you if you cannot attend or have questions. You can schedule a meeting here: BerkeleyLawASP.as.me . The slides will be posted on the ASP website .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-exams-game-plan-getting-caught-up-2/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
     },
     {
       "id": "livewhale_20270402T210000Z-340808@events.berkeley.edu",
@@ -17757,6 +19610,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_10005686",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-05",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-2/2027-04-05/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270405T230000Z-339694@events.berkeley.edu",
       "title": "David Montejano | A Red Badge of Cotton: The Treasonous Trade That Clothed the Union Army",
       "organizer": "Center for Latin American and Caribbean Studies",
@@ -17792,6 +19663,25 @@
       "url": "https://events.berkeley.edu/chem/event/317685-organic-chemistry-seminar",
       "source": "livewhale",
       "end_time": "12:00 PM"
+    },
+    {
+      "id": "berkeley_law_784904",
+      "title": "[ASP] CA Bar & Legacy UBE Bar Exam Basics & Preparing to Study",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-06",
+      "time": "1:00 PM",
+      "location": "Virtual (Zoom)",
+      "description": "Congratulations, Class of 2027! You are almost to the finish line! In this workshop, the ASP team will provide an overview of the California bar exam and the Uniform bar exam, along with some ideas for preparing to study. The workshop will be held via Zoom, but Room 141 is available if you need a quiet place on campus to join the meeting.\n\nThis workshop will be recorded. To receive the Zoom link, recording, and slides, as well as other bar-related information, please sign up for the bar study email list.\n\nAll Berkeley Law students who are planning to take a bar exam in July 2027 are welcome to sign up and attend.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-ca-bar-legacy-ube-bar-exam-basics-preparing-to-study/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20270407T023000Z-324145@events.berkeley.edu",
@@ -17957,6 +19847,26 @@
       "topics": [],
       "url": "https://admin.calbears.com/calendar.aspx?game_id=39272&sport_id=21",
       "source": "calbears"
+    },
+    {
+      "id": "berkeley_law_784866",
+      "title": "[ASP] In-Person Practice Exam",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-09",
+      "time": "1:00 PM",
+      "location": "110 Law Building",
+      "description": "Taking a practice exam is one of the best ways to prepare for law school exams! Practice helps you get comfortable with your skills and identify what you should prioritize as you study. The ASP is providing an opportunity to practice taking a law school exam under simulated exam conditions.\n\nYou should bring your laptop and a practice exam (ideally, a three- or four-hour exam). You must bring your own practice exam; no exam will be provided. Whether you should bring your outline and notes depends on whether you will have access to those materials on your exams. The point of the exercise is to simulate actual exam conditions.\n\nResources for finding practice exams are available on the Academic Skills Program website . The practice exam does not need to be from your professor so long as the form of the question is the same.\n\nIf you haven’t finished reviewing and outlining, you should still take a practice exam, but consider taking it open book. Use the practice exam as an opportunity to start learning the material .\n\nWe will be there at 1pm to provide some tips and answer questions, but please feel free to arrive late or leave early. Questions? Schedule a meeting with an ASP Fellow: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic",
+        "Science & Tech"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-in-person-practice-exam-11/",
+      "source": "berkeley_law",
+      "end_time": "4:00 PM"
     },
     {
       "id": "livewhale_20270409T230000Z-317770@events.berkeley.edu",
@@ -18267,6 +20177,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_10005687",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-12",
+      "time": "11:30 AM",
+      "location": "145 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-2/2027-04-12/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "calbears_vcal_38856-admin.calbears.com",
       "title": "California Men's Golf vs San José State",
       "organizer": "Cal Athletics",
@@ -18312,6 +20240,25 @@
       "url": "https://events.berkeley.edu/chem/event/317686-organic-chemistry-seminar",
       "source": "livewhale",
       "end_time": "12:00 PM"
+    },
+    {
+      "id": "berkeley_law_784909",
+      "title": "[ASP] Alumni Bar Wisdom",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-13",
+      "time": "1:00 PM",
+      "location": "Virtual (Zoom)",
+      "description": "Join us for an informal conversation with Berkeley Law Class of ’26 alumni who will share their bar exam wisdom, advice, and tips.The workshop will be held via Zoom, but Room 141 is available if you need a quiet place on campus to join the meeting.\n\nThis workshop will be recorded. To receive the Zoom link, recording, and slides, as well as other bar-related information, please sign up for the bar study email list.\n\nAll Berkeley Law students who are planning to take a bar exam in July 2027 are welcome to sign up and attend.",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-alumni-bar-wisdom/",
+      "source": "berkeley_law",
+      "end_time": "2:00 PM"
     },
     {
       "id": "livewhale_20270414T000000Z-326723@events.berkeley.edu",
@@ -18396,7 +20343,7 @@
     {
       "id": "livewhale_20270415T163000Z-331773@events.berkeley.edu",
       "title": "Sidon between Empire and Enterprise: Reﬂections on Economic Life and Mortuary Networks in the Achaemenid Persian period (ca. 530-300 BCE) (Helen Dixon)",
-      "organizer": "UC Berkeley",
+      "organizer": "Archaeological Research Facility",
       "date": "2027-04-15",
       "time": "9:30 AM",
       "location": "Virtual event",
@@ -18512,6 +20459,26 @@
       "topics": [],
       "url": "https://admin.calbears.com/calendar.aspx?game_id=38819&sport_id=23",
       "source": "calbears"
+    },
+    {
+      "id": "berkeley_law_784871",
+      "title": "[ASP] In-Person Practice Exam",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-16",
+      "time": "1:00 PM",
+      "location": "105 Law Building",
+      "description": "Taking a practice exam is one of the best ways to prepare for law school exams! Practice helps you get comfortable with your skills and identify what you should prioritize as you study. The ASP is providing an opportunity to practice taking a law school exam under simulated exam conditions.\n\nYou should bring your laptop and a practice exam (ideally, a three- or four-hour exam). You must bring your own practice exam; no exam will be provided. Whether you should bring your outline and notes depends on whether you will have access to those materials on your exams. The point of the exercise is to simulate actual exam conditions.\n\nResources for finding practice exams are available on the Academic Skills Program website . The practice exam does not need to be from your professor so long as the form of the question is the same.\n\nIf you haven’t finished reviewing and outlining, you should still take a practice exam, but consider taking it open book. Use the practice exam as an opportunity to start learning the material .\n\nWe will be there at 1pm to provide some tips and answer questions, but please feel free to arrive late or leave early. Questions? Schedule a meeting with an ASP Fellow: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic",
+        "Science & Tech"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-in-person-practice-exam-12/",
+      "source": "berkeley_law",
+      "end_time": "4:00 PM"
     },
     {
       "id": "livewhale_20270416T230000Z-317771@events.berkeley.edu",
@@ -18858,6 +20825,24 @@
       "end_time": "3:00 PM"
     },
     {
+      "id": "berkeley_law_784938",
+      "title": "[ASP] Drop-In Office Hours",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-19",
+      "time": "11:30 AM",
+      "location": "130 Law Building",
+      "description": "No appointment needed. No question is too small. The ASP team is hosting office hours for quick support on anything (study strategies, time management, exam prep, etc.). Whether you are wondering if you’re spending your time outside of class effectively or are stuck on something in particular, we are here to help. Feel free to arrive late or leave early.\n\nAll J.D. and LL.M. students are welcome to attend. A variety of snacks will be provided!\n\nQuestions? You can schedule a meeting with us here: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic"
+      ],
+      "topics": [
+        "law"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-drop-in-office-hours-4/",
+      "source": "berkeley_law",
+      "end_time": "12:30 PM"
+    },
+    {
       "id": "livewhale_20270419T230000Z-321995@events.berkeley.edu",
       "title": "(Thomas Carell) Cynthia A. Chan Memorial Lecture: \"The second dimension of the genetic code\"",
       "organizer": "Department of Chemistry",
@@ -19016,7 +21001,7 @@
       "source": "calbears"
     },
     {
-      "id": "livewhale_339439@events.berkeley.edu",
+      "id": "livewhale_339620@events.berkeley.edu",
       "title": "The Art Of Black Feminist Freedom: The Combahee River Collective Statement at 50",
       "organizer": "GWS",
       "date": "2027-04-23",
@@ -19029,6 +21014,7 @@
         "Student Life"
       ],
       "topics": [
+        "history-humanities",
         "social-sciences"
       ],
       "url": "https://events.berkeley.edu/live/events/339082-the-art-of-black-feminist-freedom-the-combahee",
@@ -19038,6 +21024,26 @@
         "2027-04-23",
         "2027-04-24"
       ]
+    },
+    {
+      "id": "berkeley_law_784876",
+      "title": "[ASP] In-Person Practice Exam",
+      "organizer": "Academic Skills Program",
+      "date": "2027-04-23",
+      "time": "1:00 PM",
+      "location": "105 Law Building",
+      "description": "Taking a practice exam is one of the best ways to prepare for law school exams! Practice helps you get comfortable with your skills and identify what you should prioritize as you study. The ASP is providing an opportunity to practice taking a law school exam under simulated exam conditions.\n\nYou should bring your laptop and a practice exam (ideally, a three- or four-hour exam). You must bring your own practice exam; no exam will be provided. Whether you should bring your outline and notes depends on whether you will have access to those materials on your exams. The point of the exercise is to simulate actual exam conditions.\n\nResources for finding practice exams are available on the Academic Skills Program website . The practice exam does not need to be from your professor so long as the form of the question is the same.\n\nIf you haven’t finished reviewing and outlining, you should still take a practice exam, but consider taking it open book. Use the practice exam as an opportunity to start learning the material .\n\nWe will be there at 1pm to provide some tips and answer questions, but please feel free to arrive late or leave early. Questions? Schedule a meeting with an ASP Fellow: BerkeleyLawASP.as.me .",
+      "tags": [
+        "Academic",
+        "Science & Tech"
+      ],
+      "topics": [
+        "law",
+        "workshops-skills"
+      ],
+      "url": "https://www.law.berkeley.edu/event/asp-in-person-practice-exam-13/",
+      "source": "berkeley_law",
+      "end_time": "4:00 PM"
     },
     {
       "id": "livewhale_20270423T230000Z-317772@events.berkeley.edu",
@@ -19463,6 +21469,25 @@
       ]
     },
     {
+      "id": "livewhale_20270429T180000Z-326895@events.berkeley.edu",
+      "title": "Michelle Arkin: Hacking protein-protein interaction networks with drug-like molecules",
+      "organizer": "Molecular & Cell Biology",
+      "date": "2027-04-29",
+      "time": "11:00 AM",
+      "location": "125 Li Ka Shing Center",
+      "description": "Protein complexes have been challenging to modulate with small molecules because the protein-protein interactions tend to be either large and flat or highly dynamic and disordered. We will describe how biophysical screening and covalent chemistry have yielded innovative starting points for drug discovery.\nDivision(s): MTx (Molecular Therapeutics)",
+      "tags": [
+        "Science & Tech",
+        "Arts"
+      ],
+      "topics": [
+        "biology-life-sciences"
+      ],
+      "url": "https://events.berkeley.edu/mcb/event/326895-michelle-arkin-hacking-protein-protein-interaction",
+      "source": "livewhale",
+      "end_time": "12:00 PM"
+    },
+    {
       "id": "livewhale_20270429T193000Z-324698@events.berkeley.edu",
       "title": "Ann Tate: Integrative Biology Seminar",
       "organizer": "Integrative Biology",
@@ -19766,7 +21791,7 @@
       "end_time": "11:00 AM"
     },
     {
-      "id": "livewhale_20270506T191000Z-329489@events.berkeley.edu",
+      "id": "livewhale_20270506T191000Z-330039@events.berkeley.edu",
       "title": "Lunch Poems: Beth Piatote",
       "organizer": "UC Berkeley Library",
       "date": "2027-05-06",
@@ -19780,7 +21805,7 @@
       "topics": [
         "history-humanities"
       ],
-      "url": "https://events.berkeley.edu/Library/event/329489-lunch-poems-beth-piatote",
+      "url": "https://events.berkeley.edu/live/events/329489-lunch-poems-beth-piatote",
       "source": "livewhale",
       "end_time": "1:10 PM"
     },
@@ -20848,6 +22873,108 @@
         "2027-11-18",
         "2027-11-19"
       ]
+    },
+    {
+      "id": "simons_workshops-streaming-sketching-foundations-frontiers-boot-camp::2028-01-24",
+      "title": "Streaming and Sketching: Foundations and Frontiers Boot Camp",
+      "organizer": "Simons Institute",
+      "date": "2028-01-24",
+      "time": "9:00 AM",
+      "location": "Calvin Lab auditorium — Calvin Lab",
+      "description": "Streaming and Sketching: Foundations and Frontiers Boot Camp",
+      "tags": [
+        "Science & Tech"
+      ],
+      "topics": [
+        "computer-science-data"
+      ],
+      "url": "https://simons.berkeley.edu/workshops/streaming-sketching-foundations-frontiers-boot-camp",
+      "source": "simons",
+      "end_date": "2028-01-28",
+      "dates": [
+        "2028-01-24",
+        "2028-01-25",
+        "2028-01-26",
+        "2028-01-27",
+        "2028-01-28"
+      ]
+    },
+    {
+      "id": "simons_workshops-frontiers-streaming-algorithms::2028-02-14",
+      "title": "Frontiers in Streaming Algorithms",
+      "organizer": "Simons Institute",
+      "date": "2028-02-14",
+      "time": "9:00 AM",
+      "location": "Calvin Lab auditorium — Calvin Lab",
+      "description": "Frontiers in Streaming Algorithms",
+      "tags": [
+        "Science & Tech"
+      ],
+      "topics": [
+        "computer-science-data"
+      ],
+      "url": "https://simons.berkeley.edu/workshops/frontiers-streaming-algorithms",
+      "source": "simons",
+      "end_date": "2028-02-18",
+      "dates": [
+        "2028-02-14",
+        "2028-02-15",
+        "2028-02-16",
+        "2028-02-17",
+        "2028-02-18"
+      ]
+    },
+    {
+      "id": "simons_workshops-adversarial-robustness-privacy-dynamic-algorithms::2028-03-13",
+      "title": "Adversarial Robustness, Privacy, and Dynamic Algorithms",
+      "organizer": "Simons Institute",
+      "date": "2028-03-13",
+      "time": "9:00 PM",
+      "location": "Calvin Lab auditorium — Calvin Lab",
+      "description": "Adversarial Robustness, Privacy, and Dynamic Algorithms",
+      "tags": [
+        "Science & Tech"
+      ],
+      "topics": [
+        "computer-science-data",
+        "law"
+      ],
+      "url": "https://simons.berkeley.edu/workshops/adversarial-robustness-privacy-dynamic-algorithms",
+      "source": "simons",
+      "end_date": "2028-03-17",
+      "dates": [
+        "2028-03-13",
+        "2028-03-14",
+        "2028-03-15",
+        "2028-03-16",
+        "2028-03-17"
+      ]
+    },
+    {
+      "id": "simons_workshops-extroverted-algorithms-connections-machine-learning-databases-networks::2028-04-17",
+      "title": "Extroverted Algorithms: Connections to Machine Learning, Databases, and Networks",
+      "organizer": "Simons Institute",
+      "date": "2028-04-17",
+      "time": "9:00 AM",
+      "location": "Calvin Lab auditorium — Calvin Lab",
+      "description": "Extroverted Algorithms: Connections to Machine Learning, Databases, and Networks",
+      "tags": [
+        "Science & Tech"
+      ],
+      "topics": [
+        "computer-science-data",
+        "ai-machine-learning"
+      ],
+      "url": "https://simons.berkeley.edu/workshops/extroverted-algorithms-connections-machine-learning-databases-networks",
+      "source": "simons",
+      "end_date": "2028-04-21",
+      "dates": [
+        "2028-04-17",
+        "2028-04-18",
+        "2028-04-19",
+        "2028-04-20",
+        "2028-04-21"
+      ]
     }
   ],
   "sources": [
@@ -20900,7 +23027,7 @@
       "uri": "https://cltc.berkeley.edu/events/"
     }
   ],
-  "lastUpdated": 1797328210135,
+  "lastUpdated": 1797399923949,
   "data_age_hours": 0,
   "degraded_sources": [],
   "topic_vocabulary": {
